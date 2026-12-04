@@ -1,0 +1,501 @@
+﻿id_chamado;data_abertura;data_primeira_resposta;data_resolucao;status;prioridade;categoria;canal;analista;sla_resolucao_horas
+HD-0001;2026-10-01 08:17:00;2026-10-01 08:42:00;;Em atendimento;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0002;2026-10-01 09:13:00;2026-10-01 09:29:00;2026-10-01 14:09:00;Resolvido;Crítica;Acesso e permissões;WhatsApp;Analista 03;4
+HD-0003;2026-10-01 09:31:00;2026-10-01 10:16:00;2026-10-01 18:49:00;Resolvido;Alta;Instabilidade;E-mail;Analista 02;8
+HD-0004;2026-10-01 10:54:00;2026-10-01 12:46:00;2026-10-01 14:28:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 03;24
+HD-0005;2026-10-01 11:55:00;2026-10-01 14:30:00;2026-10-01 17:11:00;Resolvido;Média;Instabilidade;Telefone;Analista 02;24
+HD-0006;2026-10-01 11:57:00;2026-10-01 12:16:00;2026-10-01 20:21:00;Resolvido;Alta;Dúvidas de utilização;E-mail;Analista 01;8
+HD-0007;2026-10-01 12:30:00;2026-10-01 12:51:00;2026-10-01 15:05:00;Resolvido;Alta;Acesso e permissões;Telefone;Analista 04;8
+HD-0008;2026-10-01 13:17:00;2026-10-01 14:45:00;2026-10-03 08:47:00;Resolvido;Baixa;Integrações;Portal;Analista 03;48
+HD-0009;2026-10-01 13:28:00;2026-10-01 13:56:00;2026-10-01 23:59:00;Resolvido;Média;Integrações;WhatsApp;Analista 03;24
+HD-0010;2026-10-01 13:44:00;2026-10-01 14:04:00;2026-10-02 06:31:00;Resolvido;Média;Integrações;E-mail;Analista 04;24
+HD-0011;2026-10-01 13:52:00;2026-10-01 15:07:00;2026-10-01 20:04:00;Resolvido;Alta;Erros de pagamento;Telefone;Analista 01;8
+HD-0012;2026-10-01 14:00:00;2026-10-01 14:28:00;2026-10-02 00:47:00;Resolvido;Média;Configuração do sistema;E-mail;Analista 05;24
+HD-0013;2026-10-01 15:26:00;2026-10-01 15:35:00;2026-10-03 07:35:00;Resolvido;Média;Integrações;E-mail;Analista 03;24
+HD-0014;2026-10-01 15:34:00;2026-10-01 15:59:00;;Aguardando cliente;Média;Integrações;Telefone;Analista 02;24
+HD-0015;2026-10-01 16:12:00;2026-10-01 17:31:00;2026-10-02 20:10:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 01;24
+HD-0016;2026-10-01 16:13:00;2026-10-01 16:42:00;2026-10-01 18:03:00;Resolvido;Crítica;Relatórios;Portal;Analista 01;4
+HD-0017;2026-10-01 16:28:00;2026-10-01 17:09:00;2026-10-01 17:48:00;Resolvido;Crítica;Dúvidas de utilização;WhatsApp;Analista 01;4
+HD-0018;2026-10-01 16:46:00;2026-10-01 16:53:00;2026-10-01 23:00:00;Resolvido;Média;Configuração do sistema;E-mail;Analista 01;24
+HD-0019;2026-10-01 16:58:00;2026-10-01 17:35:00;2026-10-02 14:14:00;Resolvido;Média;Acesso e permissões;Portal;Analista 05;24
+HD-0020;2026-10-01 17:54:00;2026-10-01 19:20:00;2026-10-02 16:53:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 04;48
+HD-0021;2026-10-01 18:16:00;2026-10-01 19:48:00;2026-10-01 22:37:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 02;8
+HD-0022;2026-10-01 18:35:00;2026-10-01 18:54:00;2026-10-04 09:56:00;Resolvido;Baixa;Integrações;Portal;Analista 04;48
+HD-0023;2026-10-01 18:44:00;2026-10-01 20:45:00;2026-10-02 04:52:00;Resolvido;Média;Configuração do sistema;Portal;Analista 04;24
+HD-0024;2026-10-02 08:05:00;2026-10-02 09:52:00;2026-10-02 10:19:00;Resolvido;Média;Instabilidade;E-mail;Analista 01;24
+HD-0025;2026-10-02 08:14:00;2026-10-02 08:54:00;2026-10-02 09:16:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 01;8
+HD-0026;2026-10-02 08:14:00;2026-10-02 08:43:00;2026-10-02 10:51:00;Resolvido;Crítica;Acesso e permissões;WhatsApp;Analista 01;4
+HD-0027;2026-10-02 08:17:00;2026-10-02 09:49:00;2026-10-02 23:30:00;Resolvido;Média;Cadastro;Portal;Analista 01;24
+HD-0028;2026-10-02 08:39:00;2026-10-02 09:04:00;2026-10-02 09:53:00;Resolvido;Alta;Erros de pagamento;E-mail;Analista 02;8
+HD-0029;2026-10-02 09:26:00;2026-10-02 11:15:00;2026-10-03 06:15:00;Resolvido;Baixa;Configuração do sistema;Telefone;Analista 02;48
+HD-0030;2026-10-02 09:45:00;2026-10-02 10:13:00;2026-10-03 03:49:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 04;48
+HD-0031;2026-10-02 09:56:00;2026-10-02 11:37:00;2026-10-06 08:53:00;Resolvido;Média;Integrações;Portal;Analista 05;24
+HD-0032;2026-10-02 10:33:00;2026-10-02 11:18:00;2026-10-02 13:46:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 02;24
+HD-0033;2026-10-02 12:59:00;2026-10-02 14:00:00;2026-10-03 03:24:00;Resolvido;Baixa;Configuração do sistema;Portal;Analista 04;48
+HD-0034;2026-10-02 13:08:00;2026-10-02 14:12:00;2026-10-03 00:05:00;Resolvido;Média;Configuração do sistema;Portal;Analista 02;24
+HD-0035;2026-10-02 13:56:00;2026-10-02 14:23:00;2026-10-02 15:13:00;Resolvido;Crítica;Erros de pagamento;Portal;Analista 01;4
+HD-0036;2026-10-02 14:09:00;2026-10-02 18:13:00;2026-10-03 22:11:00;Resolvido;Baixa;Configuração do sistema;E-mail;Analista 05;48
+HD-0037;2026-10-02 15:57:00;2026-10-02 16:37:00;2026-10-04 00:24:00;Resolvido;Média;Relatórios;WhatsApp;Analista 04;24
+HD-0038;2026-10-02 16:20:00;2026-10-02 18:06:00;2026-10-03 14:49:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 03;48
+HD-0039;2026-10-02 17:02:00;2026-10-02 23:54:00;2026-10-03 13:17:00;Resolvido;Baixa;Integrações;Portal;Analista 02;48
+HD-0040;2026-10-02 17:08:00;2026-10-02 18:02:00;2026-10-03 06:47:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 03;48
+HD-0041;2026-10-02 17:43:00;2026-10-02 18:06:00;2026-10-03 03:05:00;Resolvido;Média;Instabilidade;Portal;Analista 01;24
+HD-0042;2026-10-02 17:49:00;2026-10-02 18:25:00;2026-10-03 08:29:00;Resolvido;Média;Erros de pagamento;Portal;Analista 01;24
+HD-0043;2026-10-02 18:38:00;2026-10-02 19:33:00;2026-10-03 19:15:00;Resolvido;Média;Acesso e permissões;Portal;Analista 04;24
+HD-0044;2026-10-02 18:45:00;2026-10-02 20:04:00;2026-10-03 01:01:00;Resolvido;Baixa;Integrações;E-mail;Analista 04;48
+HD-0045;2026-10-02 18:52:00;2026-10-02 19:21:00;2026-10-03 05:20:00;Resolvido;Média;Erros de pagamento;Portal;Analista 04;24
+HD-0046;2026-10-02 18:54:00;2026-10-02 19:08:00;2026-10-02 20:57:00;Resolvido;Alta;Integrações;WhatsApp;Analista 04;8
+HD-0047;2026-10-03 10:29:00;2026-10-03 11:19:00;2026-10-03 15:14:00;Resolvido;Média;Erros de pagamento;Portal;Analista 01;24
+HD-0048;2026-10-03 12:05:00;2026-10-03 12:40:00;2026-10-03 21:47:00;Resolvido;Média;Dúvidas de utilização;Telefone;Analista 01;24
+HD-0049;2026-10-03 12:18:00;2026-10-03 13:41:00;2026-10-03 13:46:00;Resolvido;Crítica;Acesso e permissões;Telefone;Analista 04;4
+HD-0050;2026-10-03 12:34:00;2026-10-03 14:35:00;2026-10-07 21:42:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 03;24
+HD-0051;2026-10-03 14:22:00;2026-10-03 17:02:00;2026-10-03 20:48:00;Resolvido;Média;Integrações;E-mail;Analista 01;24
+HD-0052;2026-10-04 08:06:00;2026-10-04 08:36:00;;Aguardando cliente;Alta;Erros de pagamento;Portal;Analista 03;8
+HD-0053;2026-10-04 10:09:00;2026-10-04 10:52:00;2026-10-05 15:04:00;Resolvido;Média;Cadastro;WhatsApp;Analista 05;24
+HD-0054;2026-10-04 10:30:00;2026-10-04 11:33:00;2026-10-04 17:39:00;Resolvido;Média;Erros de pagamento;Portal;Analista 05;24
+HD-0055;2026-10-04 11:57:00;2026-10-04 12:57:00;2026-10-04 13:19:00;Resolvido;Alta;Relatórios;Telefone;Analista 01;8
+HD-0056;2026-10-04 12:06:00;2026-10-04 16:58:00;2026-10-05 06:16:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 01;24
+HD-0057;2026-10-04 14:17:00;2026-10-04 14:34:00;2026-10-04 17:45:00;Resolvido;Média;Configuração do sistema;Portal;Analista 01;24
+HD-0058;2026-10-04 15:00:00;2026-10-04 15:29:00;2026-10-04 18:45:00;Resolvido;Alta;Dúvidas de utilização;WhatsApp;Analista 02;8
+HD-0059;2026-10-04 15:33:00;2026-10-04 16:47:00;2026-10-04 21:05:00;Resolvido;Crítica;Configuração do sistema;E-mail;Analista 02;4
+HD-0060;2026-10-04 15:49:00;2026-10-04 16:01:00;2026-10-05 02:51:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 02;8
+HD-0061;2026-10-05 10:18:00;2026-10-05 10:24:00;2026-10-06 01:59:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 03;8
+HD-0062;2026-10-05 11:23:00;2026-10-05 11:52:00;2026-10-05 14:08:00;Resolvido;Alta;Cadastro;E-mail;Analista 04;8
+HD-0063;2026-10-05 12:35:00;2026-10-05 13:00:00;2026-10-06 05:22:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 05;24
+HD-0064;2026-10-05 12:56:00;2026-10-05 13:05:00;2026-10-05 15:50:00;Resolvido;Alta;Integrações;E-mail;Analista 05;8
+HD-0065;2026-10-05 14:21:00;2026-10-05 14:32:00;2026-10-05 17:56:00;Resolvido;Crítica;Erros de pagamento;E-mail;Analista 01;4
+HD-0066;2026-10-05 14:43:00;2026-10-05 15:32:00;2026-10-06 15:10:00;Resolvido;Baixa;Erros de pagamento;Telefone;Analista 04;48
+HD-0067;2026-10-05 14:51:00;2026-10-05 16:58:00;2026-10-05 23:14:00;Resolvido;Média;Acesso e permissões;Portal;Analista 01;24
+HD-0068;2026-10-05 14:53:00;2026-10-05 15:09:00;2026-10-07 04:06:00;Resolvido;Baixa;Configuração do sistema;WhatsApp;Analista 01;48
+HD-0069;2026-10-05 15:02:00;2026-10-05 15:49:00;2026-10-06 21:22:00;Resolvido;Média;Erros de pagamento;Portal;Analista 03;24
+HD-0070;2026-10-05 15:42:00;2026-10-05 17:17:00;2026-10-07 00:38:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 05;48
+HD-0071;2026-10-05 16:20:00;2026-10-05 16:27:00;2026-10-06 15:13:00;Resolvido;Média;Erros de pagamento;Portal;Analista 05;24
+HD-0072;2026-10-05 16:24:00;2026-10-05 17:08:00;2026-10-05 21:38:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 03;48
+HD-0073;2026-10-05 16:26:00;2026-10-05 17:33:00;2026-10-06 12:53:00;Resolvido;Baixa;Acesso e permissões;Portal;Analista 04;48
+HD-0074;2026-10-05 16:41:00;2026-10-05 16:58:00;2026-10-06 01:00:00;Resolvido;Crítica;Relatórios;Portal;Analista 02;4
+HD-0075;2026-10-05 16:41:00;2026-10-05 16:50:00;2026-10-06 07:02:00;Resolvido;Alta;Instabilidade;WhatsApp;Analista 01;8
+HD-0076;2026-10-05 16:56:00;2026-10-05 17:16:00;2026-10-05 21:44:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 03;8
+HD-0077;2026-10-05 17:24:00;2026-10-05 17:45:00;2026-10-08 08:50:00;Resolvido;Baixa;Acesso e permissões;WhatsApp;Analista 03;48
+HD-0078;2026-10-05 17:31:00;2026-10-05 18:37:00;2026-10-07 00:12:00;Resolvido;Média;Cadastro;Portal;Analista 01;24
+HD-0079;2026-10-05 18:00:00;2026-10-05 19:58:00;2026-10-07 14:54:00;Resolvido;Baixa;Relatórios;WhatsApp;Analista 02;48
+HD-0080;2026-10-05 18:02:00;2026-10-05 23:05:00;2026-10-06 08:56:00;Resolvido;Média;Erros de pagamento;Portal;Analista 03;24
+HD-0081;2026-10-05 18:56:00;2026-10-05 20:27:00;2026-10-06 02:21:00;Resolvido;Média;Instabilidade;Portal;Analista 02;24
+HD-0082;2026-10-06 08:19:00;2026-10-06 08:50:00;;Aguardando cliente;Média;Dúvidas de utilização;Portal;Analista 01;24
+HD-0083;2026-10-06 09:12:00;2026-10-06 09:33:00;2026-10-06 16:11:00;Resolvido;Média;Instabilidade;WhatsApp;Analista 05;24
+HD-0084;2026-10-06 10:08:00;2026-10-06 12:50:00;2026-10-11 14:45:00;Resolvido;Baixa;Configuração do sistema;WhatsApp;Analista 01;48
+HD-0085;2026-10-06 10:47:00;2026-10-06 11:04:00;2026-10-06 23:51:00;Resolvido;Alta;Integrações;Portal;Analista 02;8
+HD-0086;2026-10-06 11:24:00;2026-10-06 11:35:00;2026-10-06 20:28:00;Resolvido;Média;Integrações;Portal;Analista 02;24
+HD-0087;2026-10-06 12:41:00;2026-10-06 13:02:00;2026-10-06 13:49:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0088;2026-10-06 13:20:00;2026-10-06 14:18:00;2026-10-11 19:44:00;Resolvido;Baixa;Cadastro;Portal;Analista 01;48
+HD-0089;2026-10-06 13:58:00;2026-10-06 14:23:00;2026-10-07 03:58:00;Resolvido;Baixa;Acesso e permissões;Telefone;Analista 01;48
+HD-0090;2026-10-06 14:39:00;2026-10-06 15:12:00;2026-10-06 16:06:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 02;24
+HD-0091;2026-10-06 15:13:00;2026-10-06 16:55:00;2026-10-07 10:33:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0092;2026-10-06 16:19:00;2026-10-06 17:08:00;2026-10-06 21:06:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0093;2026-10-06 16:34:00;2026-10-06 17:26:00;2026-10-07 18:12:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 04;24
+HD-0094;2026-10-06 17:47:00;2026-10-06 19:20:00;2026-10-07 23:43:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 03;24
+HD-0095;2026-10-06 18:16:00;2026-10-06 19:03:00;2026-10-07 08:43:00;Resolvido;Média;Integrações;Portal;Analista 04;24
+HD-0096;2026-10-06 18:42:00;2026-10-06 18:58:00;2026-10-06 22:53:00;Resolvido;Alta;Cadastro;E-mail;Analista 03;8
+HD-0097;2026-10-06 18:49:00;2026-10-07 01:19:00;2026-10-07 21:46:00;Resolvido;Baixa;Dúvidas de utilização;E-mail;Analista 01;48
+HD-0098;2026-10-07 08:03:00;2026-10-07 09:59:00;2026-10-08 04:25:00;Resolvido;Média;Acesso e permissões;Telefone;Analista 05;24
+HD-0099;2026-10-07 08:35:00;2026-10-07 09:40:00;2026-10-09 16:31:00;Resolvido;Média;Integrações;Portal;Analista 01;24
+HD-0100;2026-10-07 08:55:00;2026-10-07 09:02:00;2026-10-07 15:02:00;Resolvido;Alta;Integrações;Telefone;Analista 04;8
+HD-0101;2026-10-07 10:00:00;2026-10-07 12:27:00;2026-10-07 23:43:00;Resolvido;Baixa;Acesso e permissões;Portal;Analista 01;48
+HD-0102;2026-10-07 11:00:00;2026-10-07 11:11:00;2026-10-07 14:45:00;Resolvido;Alta;Relatórios;Portal;Analista 02;8
+HD-0103;2026-10-07 11:43:00;2026-10-07 12:24:00;2026-10-08 05:10:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 03;24
+HD-0104;2026-10-07 12:40:00;2026-10-07 13:09:00;2026-10-07 19:03:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0105;2026-10-07 13:17:00;2026-10-07 13:41:00;2026-10-08 06:10:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 02;24
+HD-0106;2026-10-07 13:31:00;2026-10-07 13:36:00;2026-10-07 18:43:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 01;8
+HD-0107;2026-10-07 13:59:00;2026-10-07 15:16:00;2026-10-08 13:24:00;Resolvido;Média;Integrações;Portal;Analista 02;24
+HD-0108;2026-10-07 14:03:00;2026-10-07 14:12:00;2026-10-09 01:09:00;Resolvido;Média;Instabilidade;WhatsApp;Analista 02;24
+HD-0109;2026-10-07 14:11:00;2026-10-07 16:17:00;2026-10-08 15:44:00;Resolvido;Baixa;Acesso e permissões;Telefone;Analista 01;48
+HD-0110;2026-10-07 14:57:00;2026-10-07 15:24:00;2026-10-07 22:54:00;Resolvido;Alta;Cadastro;E-mail;Analista 05;8
+HD-0111;2026-10-07 15:22:00;2026-10-07 17:56:00;;Em atendimento;Média;Erros de pagamento;E-mail;Analista 01;24
+HD-0112;2026-10-07 16:05:00;2026-10-07 16:18:00;2026-10-07 19:59:00;Resolvido;Média;Instabilidade;Telefone;Analista 01;24
+HD-0113;2026-10-07 16:28:00;2026-10-07 16:37:00;2026-10-10 17:40:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 03;48
+HD-0114;2026-10-08 08:01:00;2026-10-08 08:14:00;2026-10-08 13:14:00;Resolvido;Alta;Instabilidade;WhatsApp;Analista 01;8
+HD-0115;2026-10-08 08:44:00;2026-10-08 08:50:00;;Aguardando cliente;Alta;Dúvidas de utilização;WhatsApp;Analista 01;8
+HD-0116;2026-10-08 08:49:00;2026-10-08 09:06:00;2026-10-08 20:57:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0117;2026-10-08 08:56:00;2026-10-08 09:14:00;2026-10-12 08:06:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 04;24
+HD-0118;2026-10-08 08:57:00;2026-10-08 09:39:00;2026-10-08 11:24:00;Resolvido;Alta;Relatórios;Portal;Analista 02;8
+HD-0119;2026-10-08 09:06:00;2026-10-08 11:17:00;2026-10-10 10:00:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 03;48
+HD-0120;2026-10-08 09:07:00;2026-10-08 10:36:00;;Em atendimento;Alta;Erros de pagamento;E-mail;Analista 03;8
+HD-0121;2026-10-08 09:08:00;2026-10-08 09:48:00;2026-10-09 05:34:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0122;2026-10-08 09:49:00;2026-10-08 10:25:00;2026-10-08 11:23:00;Resolvido;Alta;Erros de pagamento;WhatsApp;Analista 02;8
+HD-0123;2026-10-08 10:18:00;2026-10-08 10:28:00;2026-10-08 17:31:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 02;24
+HD-0124;2026-10-08 11:35:00;2026-10-08 13:29:00;2026-10-08 22:27:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 02;24
+HD-0125;2026-10-08 12:00:00;2026-10-08 13:59:00;2026-10-09 07:51:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 01;24
+HD-0126;2026-10-08 12:10:00;2026-10-08 12:28:00;2026-10-08 14:21:00;Resolvido;Crítica;Erros de pagamento;Portal;Analista 01;4
+HD-0127;2026-10-08 12:22:00;2026-10-08 12:58:00;2026-10-08 13:11:00;Resolvido;Alta;Erros de pagamento;E-mail;Analista 04;8
+HD-0128;2026-10-08 12:30:00;2026-10-08 13:36:00;2026-10-09 15:35:00;Resolvido;Média;Integrações;WhatsApp;Analista 02;24
+HD-0129;2026-10-08 12:37:00;2026-10-08 13:42:00;2026-10-08 17:06:00;Resolvido;Média;Integrações;Portal;Analista 05;24
+HD-0130;2026-10-08 13:20:00;2026-10-08 13:43:00;;Aguardando cliente;Alta;Dúvidas de utilização;Portal;Analista 03;8
+HD-0131;2026-10-08 14:07:00;2026-10-08 15:07:00;2026-10-08 21:06:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 02;24
+HD-0132;2026-10-08 14:10:00;2026-10-08 15:23:00;2026-10-09 04:08:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 02;24
+HD-0133;2026-10-08 14:23:00;2026-10-08 14:38:00;2026-10-08 18:25:00;Resolvido;Alta;Instabilidade;Portal;Analista 01;8
+HD-0134;2026-10-08 15:08:00;2026-10-08 22:55:00;2026-10-09 04:27:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 05;48
+HD-0135;2026-10-08 15:19:00;2026-10-08 15:52:00;2026-10-08 17:12:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0136;2026-10-08 15:39:00;2026-10-08 16:06:00;2026-10-08 17:13:00;Resolvido;Crítica;Relatórios;Telefone;Analista 02;4
+HD-0137;2026-10-08 16:37:00;2026-10-08 16:57:00;2026-10-09 12:25:00;Resolvido;Média;Integrações;WhatsApp;Analista 03;24
+HD-0138;2026-10-08 17:23:00;2026-10-08 18:09:00;2026-10-09 04:31:00;Resolvido;Alta;Cadastro;Portal;Analista 05;8
+HD-0139;2026-10-08 17:38:00;2026-10-08 19:51:00;2026-10-10 05:25:00;Resolvido;Média;Integrações;WhatsApp;Analista 04;24
+HD-0140;2026-10-08 17:51:00;2026-10-08 18:27:00;2026-10-10 06:43:00;Resolvido;Média;Configuração do sistema;Portal;Analista 03;24
+HD-0141;2026-10-08 17:55:00;2026-10-08 18:50:00;2026-10-09 03:44:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 04;24
+HD-0142;2026-10-08 18:25:00;2026-10-08 19:09:00;2026-10-09 01:59:00;Resolvido;Alta;Instabilidade;E-mail;Analista 04;8
+HD-0143;2026-10-08 18:35:00;2026-10-08 19:07:00;2026-10-09 16:55:00;Resolvido;Baixa;Configuração do sistema;Portal;Analista 02;48
+HD-0144;2026-10-09 08:59:00;2026-10-09 10:52:00;2026-10-10 06:01:00;Resolvido;Baixa;Acesso e permissões;WhatsApp;Analista 05;48
+HD-0145;2026-10-09 09:09:00;2026-10-09 10:17:00;2026-10-11 06:37:00;Resolvido;Média;Integrações;Portal;Analista 04;24
+HD-0146;2026-10-09 09:55:00;2026-10-09 10:14:00;2026-10-09 14:03:00;Resolvido;Crítica;Acesso e permissões;WhatsApp;Analista 04;4
+HD-0147;2026-10-09 10:04:00;2026-10-09 10:27:00;;Aguardando cliente;Média;Configuração do sistema;Portal;Analista 03;24
+HD-0148;2026-10-09 10:21:00;2026-10-09 10:29:00;;Em atendimento;Alta;Erros de pagamento;WhatsApp;Analista 04;8
+HD-0149;2026-10-09 10:40:00;2026-10-09 12:49:00;2026-10-09 17:52:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 01;24
+HD-0150;2026-10-09 11:17:00;2026-10-09 13:17:00;2026-10-09 13:22:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 01;8
+HD-0151;2026-10-09 11:38:00;2026-10-09 13:27:00;2026-10-09 13:32:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 03;8
+HD-0152;2026-10-09 11:41:00;2026-10-09 12:11:00;2026-10-09 13:43:00;Resolvido;Crítica;Integrações;WhatsApp;Analista 05;4
+HD-0153;2026-10-09 11:54:00;2026-10-09 15:55:00;2026-10-11 00:55:00;Resolvido;Média;Acesso e permissões;Portal;Analista 05;24
+HD-0154;2026-10-09 12:25:00;2026-10-09 12:57:00;2026-10-10 16:02:00;Resolvido;Baixa;Configuração do sistema;WhatsApp;Analista 01;48
+HD-0155;2026-10-09 12:53:00;2026-10-09 13:48:00;2026-10-10 18:22:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 05;48
+HD-0156;2026-10-09 12:53:00;2026-10-09 13:35:00;2026-10-10 07:04:00;Resolvido;Média;Cadastro;E-mail;Analista 02;24
+HD-0157;2026-10-09 13:18:00;2026-10-09 13:53:00;2026-10-10 06:33:00;Resolvido;Baixa;Integrações;WhatsApp;Analista 05;48
+HD-0158;2026-10-09 13:37:00;2026-10-09 15:43:00;2026-10-10 02:48:00;Resolvido;Média;Erros de pagamento;Portal;Analista 01;24
+HD-0159;2026-10-09 15:23:00;2026-10-09 15:42:00;2026-10-09 20:08:00;Resolvido;Média;Configuração do sistema;Portal;Analista 03;24
+HD-0160;2026-10-09 15:39:00;2026-10-09 16:30:00;2026-10-10 02:38:00;Resolvido;Baixa;Acesso e permissões;Portal;Analista 01;48
+HD-0161;2026-10-09 16:12:00;2026-10-09 17:10:00;2026-10-10 01:07:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 03;24
+HD-0162;2026-10-09 16:22:00;2026-10-09 17:15:00;;Em atendimento;Baixa;Acesso e permissões;Portal;Analista 03;48
+HD-0163;2026-10-09 16:25:00;2026-10-09 17:00:00;2026-10-09 21:11:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 02;8
+HD-0164;2026-10-09 16:55:00;2026-10-09 19:41:00;;Aguardando cliente;Média;Configuração do sistema;E-mail;Analista 04;24
+HD-0165;2026-10-09 17:05:00;2026-10-09 17:47:00;2026-10-10 18:37:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 02;24
+HD-0166;2026-10-09 17:11:00;2026-10-09 18:04:00;2026-10-10 14:15:00;Resolvido;Baixa;Integrações;E-mail;Analista 05;48
+HD-0167;2026-10-09 17:37:00;2026-10-09 18:07:00;2026-10-10 07:46:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 04;48
+HD-0168;2026-10-09 18:20:00;2026-10-09 18:41:00;2026-10-09 19:21:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0169;2026-10-09 18:45:00;2026-10-09 20:12:00;2026-10-11 02:53:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 05;48
+HD-0170;2026-10-10 11:47:00;2026-10-10 21:14:00;;Aguardando cliente;Média;Acesso e permissões;WhatsApp;Analista 03;24
+HD-0171;2026-10-10 13:12:00;2026-10-10 13:25:00;2026-10-11 03:07:00;Resolvido;Média;Cadastro;Portal;Analista 04;24
+HD-0172;2026-10-10 14:16:00;2026-10-10 15:18:00;2026-10-11 06:14:00;Resolvido;Média;Relatórios;WhatsApp;Analista 03;24
+HD-0173;2026-10-10 14:49:00;2026-10-10 15:36:00;2026-10-10 17:39:00;Resolvido;Alta;Instabilidade;WhatsApp;Analista 04;8
+HD-0174;2026-10-10 18:34:00;2026-10-11 03:43:00;2026-10-11 23:31:00;Resolvido;Baixa;Acesso e permissões;WhatsApp;Analista 03;48
+HD-0175;2026-10-11 08:53:00;2026-10-11 09:32:00;2026-10-11 10:36:00;Resolvido;Crítica;Cadastro;Portal;Analista 04;4
+HD-0176;2026-10-11 09:30:00;2026-10-11 10:21:00;2026-10-12 16:58:00;Resolvido;Média;Instabilidade;E-mail;Analista 01;24
+HD-0177;2026-10-11 11:18:00;2026-10-11 13:10:00;2026-10-11 18:32:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 03;24
+HD-0178;2026-10-11 11:34:00;2026-10-11 11:45:00;2026-10-11 14:31:00;Resolvido;Alta;Configuração do sistema;E-mail;Analista 04;8
+HD-0179;2026-10-11 12:06:00;2026-10-11 13:04:00;2026-10-11 20:19:00;Resolvido;Média;Configuração do sistema;Portal;Analista 03;24
+HD-0180;2026-10-11 15:37:00;2026-10-11 15:51:00;2026-10-11 19:45:00;Resolvido;Alta;Relatórios;E-mail;Analista 02;8
+HD-0181;2026-10-12 08:15:00;2026-10-12 09:05:00;2026-10-13 04:51:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 02;8
+HD-0182;2026-10-12 09:20:00;2026-10-12 10:00:00;2026-10-12 12:48:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 04;24
+HD-0183;2026-10-12 10:30:00;2026-10-12 11:54:00;2026-10-12 17:59:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 04;24
+HD-0184;2026-10-12 10:57:00;2026-10-12 11:56:00;2026-10-12 13:50:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 02;8
+HD-0185;2026-10-12 11:25:00;2026-10-12 12:05:00;2026-10-14 00:24:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 05;24
+HD-0186;2026-10-12 11:32:00;2026-10-12 12:05:00;2026-10-14 01:06:00;Resolvido;Baixa;Instabilidade;E-mail;Analista 03;48
+HD-0187;2026-10-12 11:38:00;2026-10-12 12:34:00;2026-10-12 14:05:00;Resolvido;Média;Acesso e permissões;Portal;Analista 02;24
+HD-0188;2026-10-12 13:33:00;2026-10-12 14:42:00;2026-10-12 19:07:00;Resolvido;Média;Integrações;Telefone;Analista 02;24
+HD-0189;2026-10-12 13:34:00;2026-10-12 13:49:00;2026-10-12 23:36:00;Resolvido;Média;Erros de pagamento;Portal;Analista 03;24
+HD-0190;2026-10-12 13:54:00;2026-10-12 14:07:00;2026-10-12 15:58:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 03;8
+HD-0191;2026-10-12 14:17:00;2026-10-12 15:17:00;2026-10-12 15:31:00;Resolvido;Alta;Integrações;WhatsApp;Analista 04;8
+HD-0192;2026-10-12 14:51:00;2026-10-12 15:23:00;2026-10-13 05:08:00;Resolvido;Alta;Configuração do sistema;Telefone;Analista 04;8
+HD-0193;2026-10-12 15:03:00;2026-10-12 17:50:00;2026-10-13 14:48:00;Resolvido;Média;Configuração do sistema;E-mail;Analista 01;24
+HD-0194;2026-10-12 15:09:00;2026-10-12 15:43:00;2026-10-12 17:46:00;Resolvido;Crítica;Integrações;Portal;Analista 04;4
+HD-0195;2026-10-12 16:14:00;2026-10-12 17:02:00;2026-10-14 02:55:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 03;24
+HD-0196;2026-10-12 17:15:00;2026-10-12 17:22:00;2026-10-13 03:44:00;Resolvido;Crítica;Erros de pagamento;Portal;Analista 01;4
+HD-0197;2026-10-12 18:18:00;2026-10-12 19:46:00;2026-10-12 22:59:00;Resolvido;Baixa;Acesso e permissões;E-mail;Analista 02;48
+HD-0198;2026-10-12 18:20:00;2026-10-12 18:25:00;2026-10-12 20:13:00;Resolvido;Crítica;Acesso e permissões;Portal;Analista 02;4
+HD-0199;2026-10-12 18:59:00;2026-10-12 23:31:00;2026-10-13 00:05:00;Resolvido;Crítica;Integrações;Portal;Analista 02;4
+HD-0200;2026-10-13 08:11:00;2026-10-13 09:08:00;;Em atendimento;Alta;Configuração do sistema;WhatsApp;Analista 04;8
+HD-0201;2026-10-13 08:13:00;2026-10-13 08:34:00;2026-10-14 11:01:00;Resolvido;Média;Acesso e permissões;Telefone;Analista 05;24
+HD-0202;2026-10-13 08:15:00;2026-10-13 09:17:00;2026-10-14 16:00:00;Resolvido;Média;Integrações;Portal;Analista 02;24
+HD-0203;2026-10-13 08:23:00;2026-10-13 10:53:00;2026-10-13 15:18:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 05;8
+HD-0204;2026-10-13 08:30:00;2026-10-13 08:51:00;2026-10-13 10:39:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 03;8
+HD-0205;2026-10-13 08:31:00;2026-10-13 11:04:00;2026-10-14 10:33:00;Resolvido;Média;Relatórios;E-mail;Analista 04;24
+HD-0206;2026-10-13 10:12:00;2026-10-13 12:20:00;2026-10-13 23:40:00;Resolvido;Média;Instabilidade;WhatsApp;Analista 02;24
+HD-0207;2026-10-13 10:36:00;2026-10-13 13:06:00;2026-10-13 13:50:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 02;24
+HD-0208;2026-10-13 10:50:00;2026-10-13 12:31:00;;Em atendimento;Média;Dúvidas de utilização;WhatsApp;Analista 04;24
+HD-0209;2026-10-13 11:14:00;2026-10-13 11:32:00;2026-10-15 16:02:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 01;24
+HD-0210;2026-10-13 11:25:00;2026-10-13 13:23:00;2026-10-13 21:52:00;Resolvido;Média;Erros de pagamento;Portal;Analista 03;24
+HD-0211;2026-10-13 13:12:00;2026-10-13 13:27:00;2026-10-14 00:57:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0212;2026-10-13 13:26:00;2026-10-13 13:43:00;2026-10-13 17:05:00;Resolvido;Alta;Integrações;Portal;Analista 02;8
+HD-0213;2026-10-13 13:39:00;2026-10-13 14:14:00;2026-10-13 20:08:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 01;8
+HD-0214;2026-10-13 13:56:00;2026-10-13 14:01:00;2026-10-14 22:11:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 04;8
+HD-0215;2026-10-13 14:18:00;2026-10-13 14:30:00;2026-10-14 04:00:00;Resolvido;Baixa;Instabilidade;E-mail;Analista 02;48
+HD-0216;2026-10-13 14:56:00;2026-10-13 17:13:00;2026-10-15 11:32:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0217;2026-10-13 16:04:00;2026-10-13 20:55:00;2026-10-14 02:50:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 04;24
+HD-0218;2026-10-13 16:32:00;2026-10-13 17:49:00;2026-10-13 23:11:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 01;24
+HD-0219;2026-10-13 16:42:00;2026-10-13 17:37:00;2026-10-14 20:14:00;Resolvido;Média;Acesso e permissões;Portal;Analista 02;24
+HD-0220;2026-10-13 17:20:00;2026-10-13 17:44:00;;Em atendimento;Média;Dúvidas de utilização;Portal;Analista 02;24
+HD-0221;2026-10-13 17:54:00;2026-10-13 18:56:00;2026-10-14 15:25:00;Resolvido;Baixa;Acesso e permissões;Portal;Analista 04;48
+HD-0222;2026-10-13 18:25:00;2026-10-13 21:22:00;2026-10-15 04:57:00;Resolvido;Baixa;Cadastro;Portal;Analista 01;48
+HD-0223;2026-10-14 08:27:00;2026-10-14 11:19:00;2026-10-14 11:24:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 04;8
+HD-0224;2026-10-14 09:15:00;2026-10-14 09:46:00;2026-10-14 10:22:00;Resolvido;Crítica;Dúvidas de utilização;Portal;Analista 04;4
+HD-0225;2026-10-14 09:18:00;2026-10-14 09:33:00;2026-10-14 12:30:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 03;8
+HD-0226;2026-10-14 09:54:00;2026-10-14 11:06:00;2026-10-14 16:44:00;Resolvido;Baixa;Instabilidade;Portal;Analista 01;48
+HD-0227;2026-10-14 10:15:00;2026-10-14 10:58:00;2026-10-14 11:26:00;Resolvido;Alta;Erros de pagamento;WhatsApp;Analista 04;8
+HD-0228;2026-10-14 10:24:00;2026-10-14 10:33:00;2026-10-14 13:00:00;Resolvido;Crítica;Configuração do sistema;Portal;Analista 04;4
+HD-0229;2026-10-14 10:40:00;2026-10-14 12:43:00;2026-10-17 18:01:00;Resolvido;Baixa;Dúvidas de utilização;Telefone;Analista 02;48
+HD-0230;2026-10-14 12:07:00;2026-10-14 12:52:00;2026-10-14 19:07:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 03;24
+HD-0231;2026-10-14 13:44:00;2026-10-14 14:14:00;2026-10-15 04:23:00;Resolvido;Média;Erros de pagamento;Portal;Analista 03;24
+HD-0232;2026-10-14 13:46:00;2026-10-14 14:04:00;2026-10-16 00:39:00;Resolvido;Baixa;Acesso e permissões;E-mail;Analista 05;48
+HD-0233;2026-10-14 13:57:00;2026-10-14 14:16:00;2026-10-15 10:33:00;Resolvido;Média;Relatórios;E-mail;Analista 01;24
+HD-0234;2026-10-14 14:21:00;2026-10-14 14:55:00;2026-10-14 23:23:00;Resolvido;Alta;Configuração do sistema;E-mail;Analista 03;8
+HD-0235;2026-10-14 14:43:00;2026-10-14 17:03:00;2026-10-15 00:38:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 01;24
+HD-0236;2026-10-14 15:35:00;2026-10-14 16:43:00;2026-10-15 02:24:00;Resolvido;Média;Integrações;WhatsApp;Analista 02;24
+HD-0237;2026-10-14 16:36:00;2026-10-14 17:08:00;2026-10-15 03:36:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 02;48
+HD-0238;2026-10-14 17:13:00;2026-10-14 17:57:00;;Aguardando cliente;Baixa;Configuração do sistema;E-mail;Analista 03;48
+HD-0239;2026-10-14 17:38:00;2026-10-14 18:06:00;2026-10-15 19:36:00;Resolvido;Baixa;Dúvidas de utilização;E-mail;Analista 04;48
+HD-0240;2026-10-14 17:53:00;2026-10-14 18:53:00;2026-10-15 02:42:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 01;24
+HD-0241;2026-10-14 18:08:00;2026-10-14 19:20:00;2026-10-16 16:44:00;Resolvido;Média;Cadastro;Portal;Analista 01;24
+HD-0242;2026-10-14 18:20:00;2026-10-14 18:31:00;2026-10-14 23:56:00;Resolvido;Alta;Configuração do sistema;WhatsApp;Analista 04;8
+HD-0243;2026-10-15 08:40:00;2026-10-15 09:30:00;2026-10-16 06:28:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 03;24
+HD-0244;2026-10-15 08:46:00;2026-10-15 09:01:00;2026-10-15 10:57:00;Resolvido;Alta;Configuração do sistema;WhatsApp;Analista 01;8
+HD-0245;2026-10-15 09:05:00;2026-10-15 11:07:00;2026-10-15 16:31:00;Resolvido;Baixa;Acesso e permissões;Telefone;Analista 05;48
+HD-0246;2026-10-15 09:58:00;2026-10-15 10:14:00;2026-10-16 03:45:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 03;24
+HD-0247;2026-10-15 11:26:00;2026-10-15 12:56:00;2026-10-15 13:42:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0248;2026-10-15 13:01:00;2026-10-15 13:35:00;2026-10-16 05:23:00;Resolvido;Baixa;Acesso e permissões;WhatsApp;Analista 04;48
+HD-0249;2026-10-15 13:50:00;2026-10-15 16:13:00;2026-10-16 02:27:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 01;24
+HD-0250;2026-10-15 14:00:00;2026-10-15 14:25:00;2026-10-16 02:57:00;Resolvido;Média;Cadastro;WhatsApp;Analista 03;24
+HD-0251;2026-10-15 14:12:00;2026-10-15 17:27:00;2026-10-15 18:24:00;Resolvido;Baixa;Acesso e permissões;Telefone;Analista 02;48
+HD-0252;2026-10-15 14:19:00;2026-10-15 14:59:00;2026-10-16 20:31:00;Resolvido;Média;Integrações;Telefone;Analista 03;24
+HD-0253;2026-10-15 15:33:00;2026-10-15 16:22:00;;Em atendimento;Crítica;Acesso e permissões;Portal;Analista 04;4
+HD-0254;2026-10-15 15:36:00;2026-10-15 16:29:00;2026-10-16 03:10:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 02;24
+HD-0255;2026-10-15 16:27:00;2026-10-15 19:33:00;2026-10-16 10:30:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 02;24
+HD-0256;2026-10-15 16:35:00;2026-10-15 18:02:00;2026-10-17 14:42:00;Resolvido;Média;Integrações;E-mail;Analista 01;24
+HD-0257;2026-10-15 17:20:00;2026-10-15 17:43:00;2026-10-15 19:12:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 01;24
+HD-0258;2026-10-15 18:12:00;2026-10-15 18:59:00;2026-10-18 22:09:00;Resolvido;Baixa;Erros de pagamento;E-mail;Analista 04;48
+HD-0259;2026-10-16 08:08:00;2026-10-16 08:55:00;2026-10-16 09:55:00;Resolvido;Crítica;Configuração do sistema;WhatsApp;Analista 02;4
+HD-0260;2026-10-16 08:40:00;2026-10-16 09:03:00;2026-10-16 13:31:00;Resolvido;Alta;Instabilidade;Portal;Analista 03;8
+HD-0261;2026-10-16 09:18:00;2026-10-16 10:16:00;2026-10-18 03:49:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 01;24
+HD-0262;2026-10-16 09:52:00;2026-10-16 10:47:00;2026-10-17 14:54:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 05;48
+HD-0263;2026-10-16 10:29:00;2026-10-16 12:15:00;2026-10-16 13:57:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0264;2026-10-16 10:38:00;2026-10-16 11:07:00;;Aguardando cliente;Alta;Instabilidade;E-mail;Analista 03;8
+HD-0265;2026-10-16 11:48:00;2026-10-16 14:41:00;2026-10-18 04:22:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 01;24
+HD-0266;2026-10-16 12:44:00;2026-10-16 15:23:00;2026-10-16 15:28:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 01;8
+HD-0267;2026-10-16 12:44:00;2026-10-16 12:56:00;;Em atendimento;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0268;2026-10-16 13:16:00;2026-10-16 14:50:00;2026-10-18 12:29:00;Resolvido;Baixa;Acesso e permissões;WhatsApp;Analista 02;48
+HD-0269;2026-10-16 14:16:00;2026-10-16 14:48:00;;Em atendimento;Baixa;Configuração do sistema;E-mail;Analista 01;48
+HD-0270;2026-10-16 14:37:00;2026-10-16 15:04:00;2026-10-18 11:37:00;Resolvido;Baixa;Integrações;Telefone;Analista 03;48
+HD-0271;2026-10-16 14:59:00;2026-10-16 15:47:00;2026-10-17 03:17:00;Resolvido;Baixa;Erros de pagamento;E-mail;Analista 01;48
+HD-0272;2026-10-16 15:02:00;2026-10-16 15:21:00;2026-10-16 19:44:00;Resolvido;Média;Cadastro;E-mail;Analista 02;24
+HD-0273;2026-10-16 15:02:00;2026-10-16 15:19:00;2026-10-16 16:03:00;Resolvido;Alta;Erros de pagamento;WhatsApp;Analista 02;8
+HD-0274;2026-10-16 16:00:00;2026-10-16 16:16:00;2026-10-17 04:04:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 04;24
+HD-0275;2026-10-16 16:06:00;2026-10-16 19:02:00;2026-10-16 19:07:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 01;24
+HD-0276;2026-10-16 16:24:00;2026-10-16 17:26:00;2026-10-16 23:40:00;Resolvido;Média;Integrações;E-mail;Analista 01;24
+HD-0277;2026-10-16 16:38:00;2026-10-16 16:46:00;2026-10-16 20:48:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 02;8
+HD-0278;2026-10-16 16:40:00;2026-10-16 18:55:00;2026-10-18 20:29:00;Resolvido;Baixa;Acesso e permissões;Portal;Analista 02;48
+HD-0279;2026-10-16 16:42:00;2026-10-16 17:45:00;2026-10-16 23:33:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 01;24
+HD-0280;2026-10-16 16:49:00;2026-10-16 19:13:00;2026-10-17 08:31:00;Resolvido;Média;Integrações;WhatsApp;Analista 04;24
+HD-0281;2026-10-16 18:19:00;2026-10-16 19:18:00;2026-10-16 23:25:00;Resolvido;Alta;Integrações;WhatsApp;Analista 04;8
+HD-0282;2026-10-17 08:22:00;2026-10-17 09:04:00;2026-10-17 19:28:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 03;24
+HD-0283;2026-10-17 12:19:00;2026-10-17 12:47:00;2026-10-17 13:09:00;Resolvido;Alta;Integrações;Portal;Analista 01;8
+HD-0284;2026-10-17 13:40:00;2026-10-17 14:29:00;2026-10-18 01:21:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 05;24
+HD-0285;2026-10-17 15:02:00;2026-10-17 15:35:00;2026-10-17 16:27:00;Resolvido;Alta;Acesso e permissões;E-mail;Analista 02;8
+HD-0286;2026-10-17 15:48:00;2026-10-17 15:55:00;2026-10-17 20:03:00;Resolvido;Alta;Configuração do sistema;WhatsApp;Analista 05;8
+HD-0287;2026-10-17 16:33:00;2026-10-17 17:54:00;2026-10-17 21:53:00;Resolvido;Alta;Acesso e permissões;Telefone;Analista 03;8
+HD-0288;2026-10-18 10:19:00;2026-10-18 10:31:00;2026-10-20 18:39:00;Resolvido;Média;Configuração do sistema;Portal;Analista 02;24
+HD-0289;2026-10-18 13:10:00;2026-10-18 13:19:00;2026-10-19 06:38:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0290;2026-10-18 13:38:00;2026-10-18 14:01:00;2026-10-19 02:40:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 02;48
+HD-0291;2026-10-18 13:51:00;2026-10-18 14:18:00;2026-10-19 00:50:00;Resolvido;Média;Erros de pagamento;Portal;Analista 01;24
+HD-0292;2026-10-19 08:36:00;2026-10-19 08:47:00;2026-10-19 19:52:00;Resolvido;Média;Configuração do sistema;Portal;Analista 05;24
+HD-0293;2026-10-19 08:41:00;2026-10-19 09:07:00;2026-10-19 14:24:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 02;8
+HD-0294;2026-10-19 09:39:00;2026-10-19 10:16:00;;Aguardando cliente;Média;Acesso e permissões;E-mail;Analista 04;24
+HD-0295;2026-10-19 10:16:00;2026-10-19 11:09:00;2026-10-19 23:21:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 03;24
+HD-0296;2026-10-19 11:45:00;2026-10-19 11:57:00;2026-10-19 16:28:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 03;8
+HD-0297;2026-10-19 12:06:00;2026-10-19 12:32:00;2026-10-19 12:49:00;Resolvido;Crítica;Erros de pagamento;E-mail;Analista 03;4
+HD-0298;2026-10-19 12:19:00;2026-10-19 13:04:00;2026-10-19 16:37:00;Resolvido;Alta;Acesso e permissões;E-mail;Analista 02;8
+HD-0299;2026-10-19 12:43:00;2026-10-19 13:44:00;2026-10-21 15:51:00;Resolvido;Média;Integrações;WhatsApp;Analista 05;24
+HD-0300;2026-10-19 14:05:00;2026-10-19 16:45:00;2026-10-21 11:47:00;Resolvido;Média;Acesso e permissões;Telefone;Analista 04;24
+HD-0301;2026-10-19 14:11:00;2026-10-19 15:08:00;;Aguardando cliente;Alta;Erros de pagamento;WhatsApp;Analista 02;8
+HD-0302;2026-10-19 14:19:00;2026-10-19 14:34:00;2026-10-19 18:22:00;Resolvido;Alta;Configuração do sistema;E-mail;Analista 04;8
+HD-0303;2026-10-19 14:24:00;2026-10-19 14:35:00;2026-10-19 17:48:00;Resolvido;Alta;Configuração do sistema;Telefone;Analista 05;8
+HD-0304;2026-10-19 14:35:00;2026-10-19 15:29:00;2026-10-19 16:53:00;Resolvido;Média;Integrações;E-mail;Analista 05;24
+HD-0305;2026-10-19 14:43:00;2026-10-19 17:02:00;2026-10-20 01:40:00;Resolvido;Média;Acesso e permissões;Portal;Analista 01;24
+HD-0306;2026-10-19 15:07:00;2026-10-19 16:23:00;2026-10-20 07:09:00;Resolvido;Baixa;Integrações;WhatsApp;Analista 05;48
+HD-0307;2026-10-19 15:30:00;2026-10-19 16:04:00;2026-10-19 16:37:00;Resolvido;Alta;Relatórios;Portal;Analista 03;8
+HD-0308;2026-10-19 16:42:00;2026-10-19 17:15:00;2026-10-19 18:18:00;Resolvido;Crítica;Configuração do sistema;E-mail;Analista 01;4
+HD-0309;2026-10-19 17:10:00;2026-10-19 20:53:00;2026-10-19 20:58:00;Resolvido;Média;Acesso e permissões;Telefone;Analista 03;24
+HD-0310;2026-10-19 17:33:00;2026-10-19 18:12:00;;Aguardando cliente;Alta;Acesso e permissões;E-mail;Analista 03;8
+HD-0311;2026-10-19 17:56:00;2026-10-19 18:16:00;;Aguardando cliente;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0312;2026-10-19 18:05:00;2026-10-19 18:38:00;;Aguardando cliente;Crítica;Integrações;WhatsApp;Analista 04;4
+HD-0313;2026-10-19 18:56:00;2026-10-19 19:13:00;2026-10-20 10:28:00;Resolvido;Média;Cadastro;Portal;Analista 02;24
+HD-0314;2026-10-20 08:14:00;2026-10-20 08:50:00;2026-10-20 09:52:00;Resolvido;Alta;Cadastro;E-mail;Analista 02;8
+HD-0315;2026-10-20 08:41:00;2026-10-20 11:46:00;2026-10-22 10:26:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0316;2026-10-20 09:44:00;2026-10-20 10:38:00;2026-10-20 12:22:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 05;24
+HD-0317;2026-10-20 09:51:00;2026-10-20 10:19:00;2026-10-20 11:24:00;Resolvido;Crítica;Cadastro;Portal;Analista 03;4
+HD-0318;2026-10-20 09:59:00;2026-10-20 10:35:00;2026-10-20 15:53:00;Resolvido;Alta;Integrações;WhatsApp;Analista 04;8
+HD-0319;2026-10-20 11:30:00;2026-10-20 11:54:00;2026-10-20 12:47:00;Resolvido;Alta;Dúvidas de utilização;E-mail;Analista 01;8
+HD-0320;2026-10-20 12:08:00;2026-10-20 12:40:00;2026-10-21 01:33:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 02;8
+HD-0321;2026-10-20 12:34:00;2026-10-20 12:39:00;2026-10-20 18:12:00;Resolvido;Alta;Cadastro;WhatsApp;Analista 03;8
+HD-0322;2026-10-20 13:25:00;2026-10-20 18:15:00;2026-10-21 03:34:00;Resolvido;Média;Cadastro;E-mail;Analista 02;24
+HD-0323;2026-10-20 13:29:00;2026-10-20 13:58:00;2026-10-20 20:46:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0324;2026-10-20 13:31:00;2026-10-20 13:44:00;2026-10-21 12:33:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0325;2026-10-20 13:50:00;2026-10-20 16:04:00;2026-10-20 18:25:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0326;2026-10-20 14:16:00;2026-10-20 15:07:00;2026-10-20 15:42:00;Resolvido;Média;Erros de pagamento;Portal;Analista 01;24
+HD-0327;2026-10-20 14:23:00;2026-10-20 14:47:00;2026-10-21 00:47:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 02;24
+HD-0328;2026-10-20 15:08:00;2026-10-20 15:49:00;2026-10-20 18:06:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 04;8
+HD-0329;2026-10-20 16:09:00;2026-10-20 18:57:00;2026-10-21 02:20:00;Resolvido;Alta;Integrações;E-mail;Analista 05;8
+HD-0330;2026-10-20 16:22:00;2026-10-20 20:29:00;2026-10-21 05:59:00;Resolvido;Média;Relatórios;Portal;Analista 03;24
+HD-0331;2026-10-20 17:19:00;2026-10-20 17:30:00;2026-10-20 22:28:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 04;8
+HD-0332;2026-10-20 17:22:00;2026-10-20 17:36:00;2026-10-20 18:02:00;Resolvido;Crítica;Erros de pagamento;Portal;Analista 02;4
+HD-0333;2026-10-20 17:30:00;2026-10-20 18:14:00;2026-10-20 20:02:00;Resolvido;Alta;Erros de pagamento;Telefone;Analista 01;8
+HD-0334;2026-10-20 17:50:00;2026-10-20 18:42:00;2026-10-20 20:38:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 03;48
+HD-0335;2026-10-20 17:55:00;2026-10-20 20:49:00;2026-10-21 05:21:00;Resolvido;Média;Configuração do sistema;Telefone;Analista 01;24
+HD-0336;2026-10-20 18:26:00;2026-10-20 19:58:00;2026-10-22 16:41:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 04;48
+HD-0337;2026-10-20 18:34:00;2026-10-20 19:02:00;2026-10-21 16:43:00;Resolvido;Média;Configuração do sistema;Portal;Analista 03;24
+HD-0338;2026-10-20 18:35:00;2026-10-20 19:16:00;2026-10-20 22:54:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 04;8
+HD-0339;2026-10-21 08:44:00;2026-10-21 13:26:00;2026-10-21 14:22:00;Resolvido;Média;Cadastro;E-mail;Analista 02;24
+HD-0340;2026-10-21 08:44:00;2026-10-21 09:18:00;2026-10-21 12:31:00;Resolvido;Média;Configuração do sistema;Portal;Analista 03;24
+HD-0341;2026-10-21 09:36:00;2026-10-21 09:43:00;2026-10-21 22:41:00;Resolvido;Alta;Integrações;WhatsApp;Analista 01;8
+HD-0342;2026-10-21 09:49:00;2026-10-21 11:06:00;2026-10-22 14:55:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0343;2026-10-21 10:33:00;2026-10-21 11:08:00;2026-10-21 11:59:00;Resolvido;Crítica;Dúvidas de utilização;WhatsApp;Analista 02;4
+HD-0344;2026-10-21 10:50:00;2026-10-21 12:56:00;2026-10-24 05:28:00;Resolvido;Baixa;Dúvidas de utilização;WhatsApp;Analista 02;48
+HD-0345;2026-10-21 10:59:00;2026-10-21 11:58:00;2026-10-22 17:30:00;Resolvido;Baixa;Dúvidas de utilização;WhatsApp;Analista 04;48
+HD-0346;2026-10-21 11:06:00;2026-10-21 11:48:00;2026-10-22 00:39:00;Resolvido;Baixa;Dúvidas de utilização;E-mail;Analista 03;48
+HD-0347;2026-10-21 12:09:00;2026-10-21 12:15:00;2026-10-21 15:47:00;Resolvido;Alta;Erros de pagamento;WhatsApp;Analista 01;8
+HD-0348;2026-10-21 12:49:00;2026-10-21 13:40:00;;Em atendimento;Média;Erros de pagamento;WhatsApp;Analista 04;24
+HD-0349;2026-10-21 13:22:00;2026-10-21 13:34:00;2026-10-22 02:33:00;Resolvido;Alta;Integrações;WhatsApp;Analista 04;8
+HD-0350;2026-10-21 13:27:00;2026-10-21 16:19:00;2026-10-21 16:24:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 03;8
+HD-0351;2026-10-21 14:00:00;2026-10-21 15:15:00;2026-10-22 01:35:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 03;48
+HD-0352;2026-10-21 14:48:00;2026-10-21 16:08:00;2026-10-22 08:42:00;Resolvido;Baixa;Integrações;WhatsApp;Analista 01;48
+HD-0353;2026-10-21 15:03:00;2026-10-21 20:39:00;2026-10-24 15:55:00;Resolvido;Baixa;Instabilidade;Portal;Analista 05;48
+HD-0354;2026-10-21 15:28:00;2026-10-21 16:04:00;;Aguardando cliente;Crítica;Configuração do sistema;Portal;Analista 02;4
+HD-0355;2026-10-21 16:46:00;2026-10-21 17:37:00;2026-10-21 22:59:00;Resolvido;Média;Integrações;WhatsApp;Analista 02;24
+HD-0356;2026-10-21 16:47:00;2026-10-21 16:52:00;2026-10-21 22:46:00;Resolvido;Alta;Dúvidas de utilização;WhatsApp;Analista 01;8
+HD-0357;2026-10-21 17:13:00;2026-10-21 18:12:00;2026-10-21 21:00:00;Resolvido;Alta;Relatórios;Portal;Analista 04;8
+HD-0358;2026-10-21 17:52:00;2026-10-21 18:01:00;2026-10-22 02:54:00;Resolvido;Alta;Relatórios;WhatsApp;Analista 03;8
+HD-0359;2026-10-21 18:42:00;2026-10-21 18:57:00;2026-10-21 19:58:00;Resolvido;Crítica;Configuração do sistema;Telefone;Analista 03;4
+HD-0360;2026-10-21 18:52:00;2026-10-21 18:57:00;2026-10-21 20:10:00;Resolvido;Crítica;Cadastro;E-mail;Analista 03;4
+HD-0361;2026-10-22 08:02:00;2026-10-22 08:51:00;2026-10-23 04:54:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 03;24
+HD-0362;2026-10-22 08:31:00;2026-10-22 10:32:00;2026-10-22 16:08:00;Resolvido;Alta;Cadastro;E-mail;Analista 02;8
+HD-0363;2026-10-22 08:36:00;2026-10-22 14:53:00;2026-10-22 23:53:00;Resolvido;Baixa;Integrações;Portal;Analista 03;48
+HD-0364;2026-10-22 09:06:00;2026-10-22 09:39:00;2026-10-22 16:56:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 04;48
+HD-0365;2026-10-22 11:05:00;2026-10-22 11:59:00;;Em atendimento;Baixa;Dúvidas de utilização;Portal;Analista 05;48
+HD-0366;2026-10-22 12:23:00;2026-10-22 12:42:00;2026-10-23 09:07:00;Resolvido;Média;Integrações;WhatsApp;Analista 02;24
+HD-0367;2026-10-22 13:45:00;2026-10-22 14:26:00;2026-10-23 17:48:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0368;2026-10-22 14:20:00;2026-10-22 14:53:00;2026-10-22 18:16:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 02;8
+HD-0369;2026-10-22 14:23:00;2026-10-22 14:49:00;2026-10-23 18:56:00;Resolvido;Baixa;Configuração do sistema;WhatsApp;Analista 02;48
+HD-0370;2026-10-22 14:37:00;2026-10-22 17:40:00;2026-10-23 04:59:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 05;24
+HD-0371;2026-10-22 14:43:00;2026-10-22 15:53:00;;Aguardando cliente;Alta;Integrações;E-mail;Analista 04;8
+HD-0372;2026-10-22 15:00:00;2026-10-22 15:29:00;2026-10-23 14:37:00;Resolvido;Média;Erros de pagamento;Portal;Analista 05;24
+HD-0373;2026-10-22 15:55:00;2026-10-22 18:17:00;2026-10-23 02:28:00;Resolvido;Média;Instabilidade;WhatsApp;Analista 03;24
+HD-0374;2026-10-22 17:25:00;2026-10-22 18:02:00;;Em atendimento;Média;Acesso e permissões;Portal;Analista 02;24
+HD-0375;2026-10-22 17:34:00;2026-10-22 17:51:00;2026-10-22 21:13:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 01;8
+HD-0376;2026-10-22 18:17:00;2026-10-22 18:27:00;;Aguardando cliente;Média;Configuração do sistema;Portal;Analista 02;24
+HD-0377;2026-10-23 08:05:00;2026-10-23 08:32:00;2026-10-23 21:42:00;Resolvido;Média;Dúvidas de utilização;Telefone;Analista 01;24
+HD-0378;2026-10-23 08:25:00;2026-10-23 09:17:00;2026-10-23 12:23:00;Resolvido;Média;Relatórios;E-mail;Analista 04;24
+HD-0379;2026-10-23 08:36:00;2026-10-23 08:50:00;2026-10-23 10:21:00;Resolvido;Crítica;Erros de pagamento;Portal;Analista 02;4
+HD-0380;2026-10-23 08:59:00;2026-10-23 09:12:00;2026-10-23 21:15:00;Resolvido;Baixa;Erros de pagamento;Telefone;Analista 02;48
+HD-0381;2026-10-23 10:39:00;2026-10-23 13:05:00;2026-10-25 03:09:00;Resolvido;Média;Instabilidade;Portal;Analista 04;24
+HD-0382;2026-10-23 10:43:00;2026-10-23 11:53:00;;Em atendimento;Baixa;Configuração do sistema;WhatsApp;Analista 01;48
+HD-0383;2026-10-23 10:55:00;2026-10-23 11:21:00;;Aguardando cliente;Alta;Configuração do sistema;Portal;Analista 05;8
+HD-0384;2026-10-23 11:38:00;2026-10-23 12:09:00;2026-10-23 14:52:00;Resolvido;Média;Cadastro;Portal;Analista 03;24
+HD-0385;2026-10-23 12:20:00;2026-10-23 12:51:00;2026-10-23 14:14:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 01;24
+HD-0386;2026-10-23 13:46:00;2026-10-23 13:51:00;2026-10-23 16:02:00;Resolvido;Alta;Configuração do sistema;WhatsApp;Analista 01;8
+HD-0387;2026-10-23 15:46:00;2026-10-23 16:12:00;2026-10-23 19:39:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 01;8
+HD-0388;2026-10-23 16:30:00;2026-10-23 16:53:00;2026-10-23 17:33:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 04;8
+HD-0389;2026-10-23 16:33:00;2026-10-23 17:34:00;2026-10-24 03:40:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 03;24
+HD-0390;2026-10-23 17:01:00;2026-10-23 17:45:00;2026-10-24 10:29:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 04;48
+HD-0391;2026-10-23 17:13:00;2026-10-23 17:20:00;2026-10-24 02:17:00;Resolvido;Média;Integrações;Portal;Analista 01;24
+HD-0392;2026-10-23 17:43:00;2026-10-23 17:49:00;2026-10-23 20:56:00;Resolvido;Crítica;Integrações;Portal;Analista 04;4
+HD-0393;2026-10-24 11:35:00;2026-10-24 12:48:00;2026-10-24 17:55:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 02;24
+HD-0394;2026-10-24 11:48:00;2026-10-24 12:38:00;2026-10-25 01:40:00;Resolvido;Média;Dúvidas de utilização;E-mail;Analista 03;24
+HD-0395;2026-10-24 18:09:00;2026-10-24 18:44:00;2026-10-25 09:48:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 05;24
+HD-0396;2026-10-25 10:22:00;2026-10-25 11:35:00;2026-10-25 17:53:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 01;24
+HD-0397;2026-10-25 11:05:00;2026-10-25 13:37:00;2026-10-26 00:28:00;Resolvido;Média;Acesso e permissões;Telefone;Analista 05;24
+HD-0398;2026-10-25 13:17:00;2026-10-25 16:34:00;2026-10-25 20:24:00;Resolvido;Baixa;Dúvidas de utilização;Portal;Analista 04;48
+HD-0399;2026-10-25 14:13:00;2026-10-25 14:21:00;2026-10-25 18:42:00;Resolvido;Alta;Instabilidade;Portal;Analista 01;8
+HD-0400;2026-10-25 14:36:00;2026-10-25 15:42:00;2026-10-26 13:33:00;Resolvido;Baixa;Configuração do sistema;WhatsApp;Analista 04;48
+HD-0401;2026-10-25 16:03:00;2026-10-25 21:31:00;2026-10-26 07:30:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0402;2026-10-26 08:59:00;2026-10-26 09:21:00;2026-10-26 10:13:00;Resolvido;Crítica;Erros de pagamento;E-mail;Analista 01;4
+HD-0403;2026-10-26 10:28:00;2026-10-26 11:15:00;2026-10-26 22:33:00;Resolvido;Média;Configuração do sistema;Portal;Analista 04;24
+HD-0404;2026-10-26 10:32:00;2026-10-26 11:54:00;2026-10-29 01:31:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 03;24
+HD-0405;2026-10-26 11:41:00;2026-10-26 12:51:00;2026-10-26 14:04:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0406;2026-10-26 12:23:00;2026-10-26 13:28:00;2026-10-26 14:12:00;Resolvido;Alta;Configuração do sistema;E-mail;Analista 04;8
+HD-0407;2026-10-26 13:14:00;2026-10-26 14:18:00;2026-10-26 20:19:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 02;24
+HD-0408;2026-10-26 13:31:00;2026-10-26 13:57:00;2026-10-26 17:17:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 05;8
+HD-0409;2026-10-26 13:52:00;2026-10-26 14:00:00;2026-10-26 14:57:00;Resolvido;Alta;Integrações;Portal;Analista 04;8
+HD-0410;2026-10-26 14:06:00;2026-10-26 14:42:00;2026-10-26 20:12:00;Resolvido;Alta;Configuração do sistema;WhatsApp;Analista 01;8
+HD-0411;2026-10-26 14:15:00;2026-10-26 19:05:00;2026-10-26 19:10:00;Resolvido;Média;Integrações;Portal;Analista 03;24
+HD-0412;2026-10-26 14:20:00;2026-10-26 15:02:00;2026-10-26 22:06:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 02;24
+HD-0413;2026-10-26 14:43:00;2026-10-26 20:35:00;2026-10-26 22:51:00;Resolvido;Baixa;Cadastro;WhatsApp;Analista 02;48
+HD-0414;2026-10-26 15:56:00;2026-10-26 16:01:00;2026-10-26 21:01:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 04;8
+HD-0415;2026-10-26 15:56:00;2026-10-26 19:04:00;2026-10-26 19:09:00;Resolvido;Média;Erros de pagamento;Telefone;Analista 05;24
+HD-0416;2026-10-26 16:15:00;2026-10-26 19:41:00;2026-10-27 21:33:00;Resolvido;Baixa;Configuração do sistema;Portal;Analista 03;48
+HD-0417;2026-10-26 16:32:00;2026-10-26 17:26:00;2026-10-26 23:37:00;Resolvido;Alta;Cadastro;WhatsApp;Analista 02;8
+HD-0418;2026-10-26 16:54:00;2026-10-26 18:42:00;2026-10-27 02:16:00;Resolvido;Média;Configuração do sistema;E-mail;Analista 02;24
+HD-0419;2026-10-26 17:38:00;2026-10-26 18:42:00;2026-10-27 12:29:00;Resolvido;Média;Integrações;E-mail;Analista 05;24
+HD-0420;2026-10-26 18:25:00;2026-10-26 21:30:00;2026-10-27 19:15:00;Resolvido;Baixa;Integrações;WhatsApp;Analista 04;48
+HD-0421;2026-10-27 08:50:00;2026-10-27 08:55:00;2026-10-28 04:28:00;Resolvido;Alta;Dúvidas de utilização;WhatsApp;Analista 03;8
+HD-0422;2026-10-27 09:27:00;2026-10-27 10:12:00;2026-10-27 10:47:00;Resolvido;Crítica;Erros de pagamento;WhatsApp;Analista 02;4
+HD-0423;2026-10-27 09:41:00;2026-10-27 10:26:00;2026-10-28 05:35:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 04;24
+HD-0424;2026-10-27 10:28:00;2026-10-27 11:09:00;2026-10-27 21:36:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 05;24
+HD-0425;2026-10-27 11:28:00;2026-10-27 11:58:00;2026-10-27 16:43:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 02;24
+HD-0426;2026-10-27 11:29:00;2026-10-27 11:34:00;2026-10-27 14:48:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 02;8
+HD-0427;2026-10-27 11:53:00;2026-10-27 14:43:00;2026-10-27 14:48:00;Resolvido;Média;Configuração do sistema;Telefone;Analista 01;24
+HD-0428;2026-10-27 12:12:00;2026-10-27 13:30:00;2026-10-28 07:12:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 03;48
+HD-0429;2026-10-27 12:29:00;2026-10-27 12:47:00;2026-10-27 20:16:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0430;2026-10-27 14:15:00;2026-10-27 15:17:00;2026-10-28 02:06:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 01;24
+HD-0431;2026-10-27 15:04:00;2026-10-27 17:56:00;2026-10-30 01:01:00;Resolvido;Baixa;Configuração do sistema;Portal;Analista 01;48
+HD-0432;2026-10-27 15:33:00;2026-10-27 17:20:00;2026-10-28 00:44:00;Resolvido;Média;Erros de pagamento;E-mail;Analista 03;24
+HD-0433;2026-10-27 16:47:00;2026-10-27 17:27:00;2026-10-27 17:47:00;Resolvido;Alta;Cadastro;WhatsApp;Analista 04;8
+HD-0434;2026-10-27 17:50:00;2026-10-27 20:14:00;;Em atendimento;Média;Erros de pagamento;WhatsApp;Analista 01;24
+HD-0435;2026-10-27 17:53:00;2026-10-27 18:03:00;2026-10-28 07:49:00;Resolvido;Média;Erros de pagamento;Portal;Analista 01;24
+HD-0436;2026-10-28 08:55:00;2026-10-28 09:28:00;2026-10-28 11:58:00;Resolvido;Alta;Erros de pagamento;WhatsApp;Analista 02;8
+HD-0437;2026-10-28 09:26:00;2026-10-28 10:36:00;;Aguardando cliente;Média;Cadastro;Telefone;Analista 03;24
+HD-0438;2026-10-28 09:48:00;2026-10-28 10:22:00;2026-10-28 11:11:00;Resolvido;Crítica;Configuração do sistema;WhatsApp;Analista 01;4
+HD-0439;2026-10-28 09:57:00;2026-10-28 10:10:00;2026-10-28 21:03:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 04;24
+HD-0440;2026-10-28 10:22:00;2026-10-28 10:35:00;;Em atendimento;Média;Configuração do sistema;Portal;Analista 04;24
+HD-0441;2026-10-28 12:58:00;2026-10-28 17:42:00;2026-10-30 03:01:00;Resolvido;Baixa;Erros de pagamento;Portal;Analista 01;48
+HD-0442;2026-10-28 13:58:00;2026-10-28 14:08:00;2026-10-28 15:32:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 04;8
+HD-0443;2026-10-28 14:36:00;2026-10-28 15:38:00;2026-10-30 14:17:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 05;48
+HD-0444;2026-10-28 14:52:00;2026-10-28 15:53:00;2026-10-28 17:38:00;Resolvido;Alta;Erros de pagamento;Portal;Analista 02;8
+HD-0445;2026-10-28 14:52:00;2026-10-28 15:42:00;2026-10-29 01:01:00;Resolvido;Alta;Integrações;E-mail;Analista 03;8
+HD-0446;2026-10-28 15:05:00;2026-10-28 19:35:00;2026-10-29 02:58:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0447;2026-10-28 15:42:00;2026-10-28 18:48:00;;Em atendimento;Média;Erros de pagamento;E-mail;Analista 04;24
+HD-0448;2026-10-28 15:50:00;2026-10-28 16:18:00;2026-10-28 22:42:00;Resolvido;Alta;Acesso e permissões;E-mail;Analista 01;8
+HD-0449;2026-10-28 16:53:00;2026-10-28 18:43:00;2026-10-31 23:53:00;Resolvido;Baixa;Dúvidas de utilização;WhatsApp;Analista 01;48
+HD-0450;2026-10-28 18:05:00;2026-10-28 18:59:00;2026-10-28 22:20:00;Resolvido;Média;Acesso e permissões;Portal;Analista 03;24
+HD-0451;2026-10-28 18:12:00;2026-10-28 18:23:00;2026-10-29 05:01:00;Resolvido;Média;Cadastro;E-mail;Analista 01;24
+HD-0452;2026-10-29 08:13:00;2026-10-29 09:24:00;2026-10-30 06:35:00;Resolvido;Média;Erros de pagamento;Portal;Analista 02;24
+HD-0453;2026-10-29 08:42:00;2026-10-29 09:12:00;2026-10-29 21:14:00;Resolvido;Média;Integrações;WhatsApp;Analista 01;24
+HD-0454;2026-10-29 08:45:00;2026-10-29 09:39:00;2026-10-29 10:16:00;Resolvido;Alta;Acesso e permissões;WhatsApp;Analista 02;8
+HD-0455;2026-10-29 08:51:00;2026-10-29 09:17:00;2026-10-29 11:29:00;Resolvido;Crítica;Dúvidas de utilização;Portal;Analista 04;4
+HD-0456;2026-10-29 10:27:00;2026-10-29 10:41:00;2026-10-29 16:02:00;Resolvido;Alta;Dúvidas de utilização;Telefone;Analista 02;8
+HD-0457;2026-10-29 11:18:00;2026-10-29 12:45:00;2026-10-30 23:26:00;Resolvido;Média;Acesso e permissões;Portal;Analista 04;24
+HD-0458;2026-10-29 11:39:00;2026-10-29 12:22:00;;Em atendimento;Média;Dúvidas de utilização;Portal;Analista 02;24
+HD-0459;2026-10-29 12:33:00;2026-10-29 12:41:00;2026-10-29 19:00:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0460;2026-10-29 13:09:00;2026-10-29 14:25:00;2026-10-30 02:53:00;Resolvido;Baixa;Acesso e permissões;Telefone;Analista 03;48
+HD-0461;2026-10-29 13:11:00;2026-10-29 14:51:00;;Em atendimento;Média;Integrações;Portal;Analista 04;24
+HD-0462;2026-10-29 13:36:00;2026-10-29 13:52:00;;Em atendimento;Crítica;Dúvidas de utilização;E-mail;Analista 01;4
+HD-0463;2026-10-29 14:19:00;2026-10-29 15:10:00;2026-10-29 19:20:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 01;24
+HD-0464;2026-10-29 15:39:00;2026-10-29 15:54:00;;Aguardando cliente;Alta;Erros de pagamento;WhatsApp;Analista 03;8
+HD-0465;2026-10-29 15:45:00;2026-10-29 16:06:00;2026-10-29 17:18:00;Resolvido;Alta;Instabilidade;WhatsApp;Analista 01;8
+HD-0466;2026-10-29 16:01:00;2026-10-29 16:19:00;2026-10-29 18:33:00;Resolvido;Alta;Relatórios;WhatsApp;Analista 02;8
+HD-0467;2026-10-29 16:05:00;2026-10-29 17:00:00;2026-10-30 01:48:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 04;24
+HD-0468;2026-10-29 16:18:00;2026-10-29 17:32:00;2026-10-30 04:26:00;Resolvido;Baixa;Configuração do sistema;Portal;Analista 03;48
+HD-0469;2026-10-29 16:25:00;2026-10-29 18:00:00;2026-10-30 19:05:00;Resolvido;Baixa;Erros de pagamento;WhatsApp;Analista 04;48
+HD-0470;2026-10-29 16:43:00;2026-10-29 17:07:00;2026-10-29 20:16:00;Resolvido;Alta;Dúvidas de utilização;Portal;Analista 05;8
+HD-0471;2026-10-29 17:09:00;2026-10-29 18:07:00;2026-10-30 12:51:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 02;24
+HD-0472;2026-10-29 17:45:00;2026-10-29 18:02:00;2026-10-30 13:50:00;Resolvido;Baixa;Instabilidade;Portal;Analista 01;48
+HD-0473;2026-10-29 17:50:00;2026-10-29 18:22:00;2026-10-29 20:13:00;Resolvido;Média;Dúvidas de utilização;WhatsApp;Analista 03;24
+HD-0474;2026-10-29 18:05:00;2026-10-29 19:59:00;2026-10-30 02:37:00;Resolvido;Média;Erros de pagamento;WhatsApp;Analista 01;24
+HD-0475;2026-10-30 08:27:00;2026-10-30 09:09:00;2026-10-31 12:52:00;Resolvido;Média;Instabilidade;Portal;Analista 02;24
+HD-0476;2026-10-30 08:53:00;2026-10-30 09:12:00;2026-10-30 14:31:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 02;8
+HD-0477;2026-10-30 09:41:00;2026-10-30 09:55:00;2026-10-30 10:49:00;Resolvido;Alta;Dúvidas de utilização;WhatsApp;Analista 01;8
+HD-0478;2026-10-30 10:58:00;2026-10-30 11:32:00;2026-10-30 12:24:00;Resolvido;Alta;Configuração do sistema;Portal;Analista 01;8
+HD-0479;2026-10-30 11:03:00;2026-10-30 11:39:00;2026-10-31 05:52:00;Resolvido;Média;Erros de pagamento;Portal;Analista 03;24
+HD-0480;2026-10-30 12:16:00;2026-10-30 12:34:00;2026-10-31 04:34:00;Resolvido;Média;Dúvidas de utilização;Portal;Analista 04;24
+HD-0481;2026-10-30 12:59:00;;;Aberto;Baixa;Acesso e permissões;Portal;;48
+HD-0482;2026-10-30 13:51:00;2026-10-30 14:06:00;2026-10-30 17:41:00;Resolvido;Alta;Erros de pagamento;E-mail;Analista 04;8
+HD-0483;2026-10-30 13:58:00;2026-10-30 15:05:00;;Em atendimento;Média;Dúvidas de utilização;WhatsApp;Analista 04;24
+HD-0484;2026-10-30 14:00:00;2026-10-30 16:13:00;2026-10-31 01:43:00;Resolvido;Baixa;Relatórios;WhatsApp;Analista 04;48
+HD-0485;2026-10-30 14:09:00;2026-10-30 14:40:00;;Aguardando cliente;Média;Configuração do sistema;Portal;Analista 04;24
+HD-0486;2026-10-30 14:11:00;2026-10-30 14:20:00;2026-10-30 17:42:00;Resolvido;Alta;Acesso e permissões;Portal;Analista 03;8
+HD-0487;2026-10-30 14:39:00;2026-10-30 16:12:00;2026-10-31 08:27:00;Resolvido;Média;Integrações;Portal;Analista 03;24
+HD-0488;2026-10-30 14:43:00;2026-10-30 15:41:00;;Aguardando cliente;Média;Erros de pagamento;WhatsApp;Analista 03;24
+HD-0489;2026-10-30 15:13:00;2026-10-30 15:30:00;2026-10-31 20:21:00;Resolvido;Média;Acesso e permissões;E-mail;Analista 03;24
+HD-0490;2026-10-30 15:24:00;2026-10-30 20:01:00;2026-10-30 20:06:00;Resolvido;Média;Configuração do sistema;WhatsApp;Analista 05;24
+HD-0491;2026-10-30 15:39:00;2026-10-30 16:03:00;;Em atendimento;Média;Cadastro;Portal;Analista 03;24
+HD-0492;2026-10-30 16:25:00;2026-10-30 16:54:00;2026-10-31 04:58:00;Resolvido;Média;Relatórios;Portal;Analista 04;24
+HD-0493;2026-10-30 16:38:00;;;Aberto;Média;Acesso e permissões;WhatsApp;;24
+HD-0494;2026-10-30 17:02:00;2026-10-30 18:30:00;;Em atendimento;Baixa;Integrações;Portal;Analista 03;48
+HD-0495;2026-10-30 17:53:00;2026-10-30 18:05:00;2026-10-31 18:33:00;Resolvido;Média;Configuração do sistema;Portal;Analista 02;24
+HD-0496;2026-10-30 18:10:00;2026-10-30 19:46:00;;Aguardando cliente;Média;Cadastro;E-mail;Analista 04;24
+HD-0497;2026-10-30 18:21:00;2026-10-30 18:55:00;2026-10-30 19:27:00;Resolvido;Média;Cadastro;Portal;Analista 01;24
+HD-0498;2026-10-30 18:42:00;2026-10-30 19:16:00;;Em atendimento;Média;Instabilidade;WhatsApp;Analista 03;24
+HD-0499;2026-10-31 13:01:00;2026-10-31 16:57:00;2026-10-31 19:27:00;Resolvido;Média;Acesso e permissões;WhatsApp;Analista 01;24
+HD-0500;2026-10-31 18:28:00;2026-10-31 19:59:00;;Em atendimento;Baixa;Configuração do sistema;Portal;Analista 04;48
